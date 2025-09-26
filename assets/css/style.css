@@ -1,0 +1,22 @@
+body {
+  background-color: #12122b; /* dark background */
+}
+
+.carousel-img {
+  max-height: 400px;        /* make images smaller */
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: rgb(68, 8, 68); /* mustard color */
+}
+
+.carousel-indicators .active {
+  background-color: #FF6F61; /* coral color */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1); /* make arrows visible on dark bg */
+}
